@@ -1,0 +1,12 @@
+{
+  "description": "Sohrab - Cash on Delivery online store for Pakistan",
+  "owner": {
+    "username": "arbanbloom7572-ctrl"
+  },
+  "records": {
+    "URL": "https://sohrab-store.sohrab-store.workers.dev"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
